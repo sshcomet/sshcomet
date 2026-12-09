@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.jpg" alt="banner" width="420" />
+  <img src="banner.jpg" alt="banner"/>
 </p>
 
 <h2 align="center">hi, i'm Comet</h2>
